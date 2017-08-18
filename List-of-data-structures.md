@@ -12,3 +12,11 @@ Trees
 11. Heap.
 12. B Tree.
 13. B+ Tree.
+***
+Lists 
+1. ArrayList.
+2. Singly linked list.
+3. Doubly linked list.
+4. Self-organizing list.
+5. Skip list.
+6. Zipper.
