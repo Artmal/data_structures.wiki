@@ -1,13 +1,13 @@
 Trees
 1. [Tree](https://en.wikipedia.org/wiki/Tree_(data_structure)).
-2. Binary Tree.
-3. Binary Search tree.
-4. AVL Tree.
-5. Red-black Tree.
-6. Splay Tree.
-7. N-ary Tree.
-8. Trie.
-9. Suffix Tree.
+2. [Binary Tree](https://en.wikipedia.org/wiki/Binary_tree).
+3. [Binary Search Tree](https://en.wikipedia.org/wiki/Binary_search_tree).
+4. [AVL Tree](https://en.wikipedia.org/wiki/AVL_tree).
+5. [Red-black Tree](https://en.wikipedia.org/wiki/Red%E2%80%93black_tree).
+6. [Splay Tree](https://en.wikipedia.org/wiki/Splay_tree).
+7. [N-ary Tree](https://en.wikipedia.org/wiki/K-ary_tree).
+8. [Trie](https://en.wikipedia.org/wiki/Trie).
+9. [Suffix Tree](https://en.wikipedia.org/wiki/Suffix_tree).
 10. Huffman Tree.
 11. Heap.
 12. B Tree.
