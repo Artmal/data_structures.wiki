@@ -1,5 +1,5 @@
 Trees
-1. [Tree](https://en.wikipedia.org/wiki/Tree_(data_structure)).
+1. [[Done](https://github.com/Artmal/data_structures/tree/master/src/com/artmal/trees/tree)] [Tree](https://en.wikipedia.org/wiki/Tree_(data_structure)).
 2. [Binary Tree](https://en.wikipedia.org/wiki/Binary_tree).
 3. [Binary Search Tree](https://en.wikipedia.org/wiki/Binary_search_tree).
 4. [AVL Tree](https://en.wikipedia.org/wiki/AVL_tree).
