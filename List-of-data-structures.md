@@ -1,6 +1,6 @@
 Trees
 1. [[Done](https://github.com/Artmal/data_structures/tree/master/src/com/artmal/trees/tree)] Tree.
-2. [Done] Binary Tree.
+2. [[Done](https://github.com/Artmal/data_structures/tree/master/src/com/artmal/trees/binary_tree)] Binary Tree.
 3. Binary Search Tree.
 4. AVL Tree.
 5. Red-black Tree.
